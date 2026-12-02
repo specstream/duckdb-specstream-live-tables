@@ -1,0 +1,5 @@
+{"updated": "2026-12-02", "families": [
+ {"family": "carriers", "name": "Trucking companies", "path": "/data/carriers", "lists": 5434, "rows": 5342229, "min_price_usd": 15, "max_price_usd": 2028.9},
+ {"family": "tenders", "name": "Public tenders", "path": "/data/tenders", "lists": 1829, "rows": 292215, "min_price_usd": 15, "max_price_usd": 366.83},
+ {"family": "agencies", "name": "Agencies", "path": "/data/agencies", "lists": 9, "rows": 750, "min_price_usd": null, "max_price_usd": null}
+]}

@@ -1,0 +1,4 @@
+{"lists": [
+ {"title": "New trucking companies in the US", "page": "https://specstream.ai/data/carriers/new", "rows": 10761, "price_usd": 187.61, "period": "carriers whose USDOT number FMCSA added in 30 days", "updated": "2026-11-19", "feed_usd_month": 217.83, "columns": ["Legal name"]},
+ {"title": "Trucking companies in Texas", "page": "https://specstream.ai/data/carriers/state/texas", "rows": 194890, "price_usd": 2028.9, "period": null, "updated": "2026-11-19", "feed_usd_month": null}
+]}
